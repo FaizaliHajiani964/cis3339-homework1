@@ -233,4 +233,4 @@ While MongoDB is unreachable, the API answers `503` with a clear message and the
 
 ## AI tool acknowledgment
 
-This project was completed with the help of Claude (Anthropic), as permitted by the assignment. The assignment instructions, starter code, and grading rubric were given to the tool with the request to complete the assignment. The tool wrote the Vue frontend, the Express and MongoDB backend, the tests, and this README, and ran the assignment's test plan against a local MongoDB server.
+This project was completed with the help of Claude (Anthropic), as permitted by the assignment. The assignment instructions, starter code, and grading rubric were given to the tool.
