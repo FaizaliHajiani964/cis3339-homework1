@@ -1,0 +1,18 @@
+# Dependencies: installed with `npm install`, never committed
+node_modules/
+
+# Production build output: created by `npm run build`
+frontend/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Note: backend/.env is NOT ignored. The assignment requires the real .env file to be
+# committed, and it holds only a local MongoDB address with no passwords or secrets.
